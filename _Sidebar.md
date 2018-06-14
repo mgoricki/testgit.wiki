@@ -1,1 +1,1 @@
-sidebar
+sidebar navigation page
